@@ -1,4 +1,4 @@
-# viralnote-app
+# ViralNote
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,155 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-viralnote-app is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://viralnote.app/
+ViralNote is an AI‑powered social media scheduling platform that helps brands and creators generate posts, video clips, and ads in their own voice. Leveraging large language models such as Claude, ChatGPT and Gemini, the service automates content creation, scheduling across multiple networks, and ad generation from a single link. It offers a free tier with basic drafting tools and paid plans that unlock publishing to ten major platforms, AI‑driven ad creation, and advanced analytics.
+
+**Areas:** AI · Social Media · Scheduler · Marketing · Automation
+
+## ViralNote on APIs.io
+
+Everything profiled for ViralNote is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/viralnote-app/](https://apis.io/providers/viralnote-app/)** — or go straight to one of the APIs or properties below.
+
+### APIs (15)
+
+- [ViralNote Accounts API](https://apis.io/apis/viralnote-app/viralnote-app-accounts-api/) — The Accounts API from ViralNote, for accounts.
+- [ViralNote AI Visibility API](https://apis.io/apis/viralnote-app/viralnote-app-ai-visibility-api/) — The AI Visibility API from ViralNote, for ai visibility.
+- [ViralNote Analytics API](https://apis.io/apis/viralnote-app/viralnote-app-analytics-api/) — The Analytics API from ViralNote, for analytics.
+- [ViralNote API keys API](https://apis.io/apis/viralnote-app/viralnote-app-api-keys-api/) — The API keys API from ViralNote, for api keys.
+- [ViralNote Billing API](https://apis.io/apis/viralnote-app/viralnote-app-billing-api/) — The Billing API from ViralNote, for billing.
+- [ViralNote Brands API](https://apis.io/apis/viralnote-app/viralnote-app-brands-api/) — The Brands API from ViralNote, for brands.
+- [ViralNote Comments API](https://apis.io/apis/viralnote-app/viralnote-app-comments-api/) — The Comments API from ViralNote, for comments.
+- [ViralNote Credits API](https://apis.io/apis/viralnote-app/viralnote-app-credits-api/) — The Credits API from ViralNote, for credits.
+- [ViralNote Generate API](https://apis.io/apis/viralnote-app/viralnote-app-generate-api/) — The Generate API from ViralNote, for generate.
+- [ViralNote Media API](https://apis.io/apis/viralnote-app/viralnote-app-media-api/) — The Media API from ViralNote, for media.
+- [ViralNote Posts API](https://apis.io/apis/viralnote-app/viralnote-app-posts-api/) — The Posts API from ViralNote, for posts.
+- [ViralNote Products API](https://apis.io/apis/viralnote-app/viralnote-app-products-api/) — The Products API from ViralNote, for products.
+- [ViralNote Social Accounts API](https://apis.io/apis/viralnote-app/viralnote-app-social-accounts-api/) — The Social Accounts API from ViralNote, for social accounts.
+- [ViralNote System API](https://apis.io/apis/viralnote-app/viralnote-app-system-api/) — The System API from ViralNote, for system.
+- [ViralNote Webhooks API](https://apis.io/apis/viralnote-app/viralnote-app-webhooks-api/) — The Webhooks API from ViralNote, for webhooks.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [ViralNote Agentic Access](https://apis.io/agentic-access/viralnote-app/viralnote-app-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [AdJob](https://apis.io/schemas/viralnote-app/viralnote-app-ad-job/)
+- [AiVisibilityAction](https://apis.io/schemas/viralnote-app/viralnote-app-ai-visibility-action/)
+- [AiVisibilityResult](https://apis.io/schemas/viralnote-app/viralnote-app-ai-visibility-result/)
+- [AiVisibilityStatus](https://apis.io/schemas/viralnote-app/viralnote-app-ai-visibility-status/)
+- [BrandProfile](https://apis.io/schemas/viralnote-app/viralnote-app-brand-profile/)
+- [PlatformMetadata](https://apis.io/schemas/viralnote-app/viralnote-app-platform-metadata/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Viralnote App Context](https://apis.io/jsonld/viralnote-app/viralnote-app-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [ViralNote API Rules](https://apis.io/rules/viralnote-app/viralnote-app-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [ViralNote Authentication](https://apis.io/security/viralnote-app/viralnote-app-authentication/)
+- [ViralNote Domain Security](https://apis.io/security/viralnote-app/viralnote-app-domain-security/)
+
+#### OAuth scopes (1)
+
+The permissions the API asks for.
+
+- [ViralNote Scopes](https://apis.io/scopes/viralnote-app/viralnote-app-scopes/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [ViralNote Plans Pricing](https://apis.io/plans/viralnote-app/viralnote-app-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://www.viralnote.app/)
+- [Documentation](https://www.viralnote.app/developers/docs)
+- [Getting started](https://www.viralnote.app/mcp)
+- [API reference](https://www.viralnote.app/openapi.json)
+- [Pricing](https://www.viralnote.app/pricing)
+- [Support](https://www.viralnote.app/help)
+- [Blog](https://www.viralnote.app/blog)
+- [Terms of service](https://www.viralnote.app/terms)
+- [Privacy policy](https://www.viralnote.app/privacy)
+- [GitHub](https://github.com/viralnote)
+
+## API Evangelist rating
+
+**Kin Score 60.6** — strong · rubric 0.30.0 · scored 2026-11-28
+
+| Facet | Score |
+|---|---|
+| Discoverability | 83.9 |
+| Contract quality | 71.9 |
+| Contract governance | 79.1 |
+| Operational transparency | 4.8 |
+| Developer ergonomics | 63.6 |
+| Access clarity | 48.5 |
+
+**Agent readiness 73.1** — agent-native
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | verified |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | verified |
+| Event Surface Described | — |
+| Agent Skills | unknown |
+| Well Known Catalog | yes |
+| Consent Identity | signal |
+| Agent Card | conformant |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 26.4** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/viralnote-app/](https://apis.io/providers/viralnote-app/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for ViralNote: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/viralnote-app/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
